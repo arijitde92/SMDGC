@@ -1,0 +1,16 @@
+# Install PyTorch first (see README). On Linux the default build includes CUDA; elsewhere, e.g.
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch>=2.4
+monai==1.6.2
+numpy==2.5.5
+scipy==1.18.1
+nibabel==5.5.0
+pandas==3.1.2
+matplotlib==3.11.2
+tensorboard==2.22.0
+tqdm==4.70.1
+# Graph cut back-end: each alpha-beta swap move is one s-t min-cut solved by PyMaxflow
+# (prebuilt wheels, no C++ compiler needed).
+PyMaxflow==1.3.2
+# Tests
+pytest>=8
