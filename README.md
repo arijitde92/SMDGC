@@ -10,7 +10,7 @@
 >
 > <sup>1</sup>Jadavpur University, Kolkata, India
 >
-> *Pattern Recognition. ICPR 2024. Lecture Notes in Computer Science, vol 15313, Springer, Cham* &nbsp;·&nbsp; [Paper (Springer)](https://doi.org/10.1007/978-3-031-78201-5_16) &nbsp;·&nbsp; [PDF](paper/ICPR_2024.pdf)
+> *Pattern Recognition. ICPR 2024. Lecture Notes in Computer Science, vol 15313, Springer, Cham* &nbsp;·&nbsp; [Paper (Springer)](https://doi.org/10.1007/978-3-031-78201-5_16) &nbsp;·&nbsp; [PDF](paper/ICPR_2024.pdf) &nbsp;·&nbsp; [App](#try-the-app)
 
 * * *
 
@@ -73,6 +73,16 @@ the voxels where SMDGC and the manual labels disagree.</sub>
 
 <sub>Training over the five folds (100 epochs): (a) training loss, (b) SMDGC validation Dice of each subfield
 (mean ± 1 SD across folds).</sub>
+
+* * *
+
+## Try the App
+
+A standalone application lets you upload your own scan and test the model, with no Python or installation.
+
+**[Download the SMDGC app](https://drive.google.com/file/d/129re-vPsOF2RD4HvzRpgwj45O8VWGwMV/view?usp=sharing)**
+
+Unzip the download and run the `.exe` file.
 
 * * *
 
